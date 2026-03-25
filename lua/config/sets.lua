@@ -1,0 +1,19 @@
+local opt = vim.opt
+
+opt.scrolloff = 8
+opt.nu = true
+opt.smartindent = true
+opt.hlsearch = false
+opt.incsearch = true
+opt.swapfile = false
+opt.termguicolors = false
+opt.relativenumber = true
+opt.clipboard   = "unnamedplus"
+opt.statusline  = "%F"
+opt.signcolumn  = "yes"
+opt.colorcolumn = "100"
+opt.updatetime  = 50
+opt.tabstop     = 4
+opt.softtabstop = 4
+opt.shiftwidth  = 4
+syntax          = true
